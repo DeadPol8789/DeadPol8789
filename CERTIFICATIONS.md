@@ -13,6 +13,15 @@ The main profile README only displays a selected group of the most relevant item
 - **Year:** 2026
 - **Area:** Python fundamentals
 
+### Coding Foundations
+
+- **Issuer:** SoloLearn
+- **Year:** 2026
+- **Date:** 2026-12-19
+- **Type:** Certificate of completion
+- **Area:** Programming fundamentals and coding concepts
+- **Credential ID:** CC-R49UBYD1
+
 ### Python Fundamentals
 
 - **Issuer:** Coddy
