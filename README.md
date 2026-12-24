@@ -88,6 +88,7 @@ Selected training:
 - **Introduction to Python** — SoloLearn, 2026
 - **Introduction to Java** — SoloLearn, 2026
 - **SQL Intermediate** — SoloLearn, 2026
+- **Coding Foundations** — SoloLearn, 2026
 - **AI Prompts Fundamentals** — Coddy, 2026
 
 [View all certifications and completed training →](CERTIFICATIONS.md)
